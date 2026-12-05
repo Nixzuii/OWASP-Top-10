@@ -35,3 +35,11 @@ If a user can reach functionality they are not permitted to use, this is called 
 ```URL
 https://insecure-website.com/admin
 ```
+
+This might be accessible by any user, not only administrative users who have a link to the functionality in their user interface. In some cases, the administrative URL might be disclosed in other locations, such as the `robots.txt` file:
+
+```URL
+https://insecure-website.com/robots.txt
+```
+
+Even if the URL isn't disclosed anywhere, an attacker may be able to use a wordlist to brute-force the location of the sensitive functionality.
