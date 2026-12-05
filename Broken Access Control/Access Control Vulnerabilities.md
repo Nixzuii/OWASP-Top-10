@@ -30,4 +30,8 @@ Broken access control vulnerabilities occur when a user can access resources or 
 
 If a user can reach functionality they are not permitted to use, this is called vertical privilege escalation. For example, if a non-administrative user can access an admin page and delete user accounts, that is vertical privilege escalation.  
 
-**Unprotected Functionality**: At its most basic, vertical privilege escalation happens when an application does not protect sensitive functionality at all. For example, administrative functions might be linked from an administrator's welcome page but not from a regular user's page. Even so, a user may still be able to reach those functions by browsing directly to the admin URL.
+**Unprotected Functionality**: At its most basic, vertical privilege escalation happens when an application does not protect sensitive functionality at all. For example, administrative functions might be linked from an administrator's welcome page but not from a regular user's page. Even so, a user may still be able to reach those functions by browsing directly to the admin URL. For example, a website might host sensitive functionality at the following URL:
+
+```URL
+https://insecure-website.com/admin
+```
