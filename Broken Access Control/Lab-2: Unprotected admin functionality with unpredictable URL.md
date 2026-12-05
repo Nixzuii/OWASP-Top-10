@@ -64,7 +64,7 @@ if (isAdmin) {
 
 The admin link is hidden from regular users by client-side logic, but the **hardcoded path is shipped to every visitor**: **`/admin-3pwst3`**.
 
-![Admin path disclosed in page source](screenshots/04-source-code-admin-path.png)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/fb58fd90-7626-40f1-9f2d-bfdfa19d9204" />
 
 > 💡 The `isAdmin` check only decides whether the link is *displayed*. It does nothing to stop a user from requesting the URL directly.
 
@@ -85,7 +85,7 @@ The panel loaded **without any authentication or authorization check**. It lists
 - `wiener`
 - `carlos`
 
-![Admin panel accessible without authentication](screenshots/05-admin-panel.png)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/96140d34-b03c-4f6a-af18-1151dba85593" />
 
 ### 4.2 Deleting the target user
 
@@ -97,7 +97,7 @@ I clicked **Delete** next to `carlos`. The application responded with **"User de
 
 The lab banner shows **"Congratulations, you solved the lab!"** and the status changed from *Not solved* to **Solved**.
 
-![Lab solved](screenshots/06-lab-solved.png)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/3dd34c35-cdcc-49a2-8035-e69038b5d4a8" />
 
 ---
 
