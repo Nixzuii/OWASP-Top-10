@@ -10,10 +10,14 @@
 
 **Broken access controls** are common and often a critical security vulnerability. Designing and managing access controls is a complex, ever-changing problem, because business, organizational, and legal requirements all have to be turned into a technical implementation. Humans have to make these design decisions, so the chance of error is high. There are 3 types of access controls:
 
-### Vertical Access Controls
+### 1. Vertical Access Controls
 
 Vertical access controls restrict sensitive functionality to specific types of users. With vertical access controls, different types of users can use different application functions. For example, an administrator might be able to modify or delete any user's account, while an ordinary user cannot perform those actions. Vertical access controls can also be detailed implementations of security models that enforce business policies such as separation of duties and least privilege.
 
-### Horizontal Access Controls
+### 2. Horizontal Access Controls
 
 Horizontal access controls restrict access to resources so that each user can reach only their own. With horizontal access controls, different users can access different subsets of the same type of resource. For example, a banking application lets a user view transactions and make payments from their own accounts, but not from any other user's accounts.
+
+### 3. Context-dependant Access Controls
+
+Context-dependent access controls restrict access to functions and resources based on the current state of the application or how the user has interacted with it. These controls stop users from performing actions in the wrong order. For example, a retail website might prevent users from changing the contents of their shopping cart after they have paid.
