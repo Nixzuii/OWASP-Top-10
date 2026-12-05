@@ -62,3 +62,5 @@ This might not be directly guessable by an attacker. However, the application mi
 	}
 </script>
 ```
+
+This script adds a link to the user's UI if they are an admin user. However, the script containing the URL is visible to all users regardless of their role
