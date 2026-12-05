@@ -1,7 +1,7 @@
 # CTF Writeup: Unprotected Admin Functionality
 
-| | |
-|---|---|
+| Title | Description |
+| :--- | :--- |
 | **Platform** | PortSwigger Web Security Academy |
 | **Challenge** | Lab: Unprotected admin functionality |
 | **Category** | Web Security → Access Control |
