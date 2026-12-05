@@ -8,4 +8,12 @@
 
 <img width="781" height="461" alt="image" src="https://github.com/user-attachments/assets/a15eaa16-7b22-498a-947a-474691be2f5e" />
 
-**Broken access controls** are common and often a critical security vulnerability. Designing and managing access controls is a complex, ever-changing problem, because business, organizational, and legal requirements all have to be turned into a technical implementation. Humans have to make these design decisions, so the chance of error is high.
+**Broken access controls** are common and often a critical security vulnerability. Designing and managing access controls is a complex, ever-changing problem, because business, organizational, and legal requirements all have to be turned into a technical implementation. Humans have to make these design decisions, so the chance of error is high. There are 3 types of access controls:
+
+### Vertical Access Controls
+
+Vertical access controls restrict sensitive functionality to specific types of users. With vertical access controls, different types of users can use different application functions. For example, an administrator might be able to modify or delete any user's account, while an ordinary user cannot perform those actions. Vertical access controls can also be detailed implementations of security models that enforce business policies such as separation of duties and least privilege.
+
+### Horizontal Access Controls
+
+Horizontal access controls restrict access to resources so that each user can reach only their own. With horizontal access controls, different users can access different subsets of the same type of resource. For example, a banking application lets a user view transactions and make payments from their own accounts, but not from any other user's accounts.
