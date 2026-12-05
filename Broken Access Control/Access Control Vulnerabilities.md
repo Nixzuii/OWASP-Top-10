@@ -21,3 +21,13 @@ Horizontal access controls restrict access to resources so that each user can re
 ### 3. Context-dependant Access Controls
 
 Context-dependent access controls restrict access to functions and resources based on the current state of the application or how the user has interacted with it. These controls stop users from performing actions in the wrong order. For example, a retail website might prevent users from changing the contents of their shopping cart after they have paid.
+
+## Examples of Broken Access Controls
+
+Broken access control vulnerabilities occur when a user can access resources or perform actions that they are not meant to be allowed to.
+
+### Vertical Privilege Escalation
+
+If a user can reach functionality they are not permitted to use, this is called vertical privilege escalation. For example, if a non-administrative user can access an admin page and delete user accounts, that is vertical privilege escalation.  
+
+**Unprotected Functionality**: At its most basic, vertical privilege escalation happens when an application does not protect sensitive functionality at all. For example, administrative functions might be linked from an administrator's welcome page but not from a regular user's page. Even so, a user may still be able to reach those functions by browsing directly to the admin URL.
