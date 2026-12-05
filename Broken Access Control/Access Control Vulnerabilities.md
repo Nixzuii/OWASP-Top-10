@@ -42,4 +42,23 @@ This might be accessible by any user, not only administrative users who have a l
 https://insecure-website.com/robots.txt
 ```
 
-Even if the URL isn't disclosed anywhere, an attacker may be able to use a wordlist to brute-force the location of the sensitive functionality.
+Even if the URL isn't disclosed anywhere, an attacker may be able to use a wordlist to brute-force the location of the sensitive functionality. In some cases, sensitive functionality is hidden behind a less predictable URL. This is an example of what is called "security by obscurity." However, hiding functionality is not effective access control, because users can discover the obscured URL in several ways. Imagine an application that hosts administrative functions at the following URL:
+
+```URL
+https://insecure-website.com/administrator-panel-yb556
+```
+
+This might not be directly guessable by an attacker. However, the application might still leak the URL to users. The URL might be disclosed in JavaScript that constructs the user interface based on the user's role:
+
+```JS
+<script>
+	var isAdmin = false;
+	if (isAdmin) {
+		...
+		var adminPanelTag = document.createElement('a');
+		adminPanelTag.setAttribute('href', 'https://insecure-website.com/administrator-panel-yb556');
+		adminPanelTag.innerText = 'Admin panel';
+		...
+	}
+</script>
+```
