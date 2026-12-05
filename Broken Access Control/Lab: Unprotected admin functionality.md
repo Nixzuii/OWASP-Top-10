@@ -47,7 +47,7 @@ Disallow: /administrator-panel
 
 The file discloses the hidden admin path: **`/administrator-panel`**.
 
-![robots.txt disclosure](screenshots/03-robots-txt.png)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/e6a5f894-934e-4853-8244-550cd2c9f089" />
 
 > 💡 `robots.txt` is a polite request to crawlers, **not** a security control. Listing a sensitive path here advertises it to attackers.
 
@@ -68,7 +68,7 @@ The panel loaded **without any authentication or authorization check**. I was no
 - `wiener`
 - `carlos`
 
-![Admin panel accessible without authentication](screenshots/04-admin-panel.png)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/cbfe8335-16db-403d-8aa3-0b05923063c7" />
 
 ### 4.2 Deleting the target user
 
@@ -80,7 +80,7 @@ I clicked **Delete** next to `carlos`. The application responded with **"User de
 
 The lab banner shows **"Congratulations, you solved the lab!"** and the status changed from *Not solved* to **Solved**.
 
-![Lab solved](screenshots/05-lab-solved.png)
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/6a40dd23-ba5e-4dd3-a48f-580ca9002f1c" />
 
 ---
 
